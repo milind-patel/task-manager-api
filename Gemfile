@@ -35,7 +35,7 @@ gem "thruster", require: false
 gem "image_processing", "~> 1.2"
 
 # GraphQL
-gem "graphql", "~> 2.0"
+gem "graphql", "~> 2.6"
 
 # Authentication
 gem "devise", "~> 4.9"
